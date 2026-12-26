@@ -77,7 +77,7 @@ cornerpad-git/
 │   └── test_gestures.py      # Unit tests for gestures, config, audio, icon
 ├── CornerPad.vbs             # Windowless launcher (source mode)
 ├── CornerPadStudio.spec      # PyInstaller spec
-├── LICENSE                   # MIT License
+├── LICENSE                   # PolyForm Noncommercial 1.0.0 (Copyright © 2026 Joel)
 ├── main.py                   # Entry point
 ├── README.md
 └── requirements-dev.txt
@@ -97,4 +97,7 @@ git push -u origin main
 
 ## License
 
-[MIT](LICENSE)
+**Copyright (c) 2026 Joel** — licensed under the [**PolyForm Noncommercial License 1.0.0**](LICENSE).
+
+- **Source-available:** Anyone is free to view, use, study, modify, and share this software for **noncommercial purposes** (keeping the required copyright notice and license terms).
+- **No commercial use or resale:** Nobody else may sell this software, bundle it in a paid product, or use it commercially without explicit written permission from **Joel**.
